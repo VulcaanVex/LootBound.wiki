@@ -1,6 +1,6 @@
-LootBound Wiki:
+# LootBound Wiki:
 
-    INFO
+    
     DECORATION
         
     TWEAKES
