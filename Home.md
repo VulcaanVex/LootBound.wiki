@@ -1,1 +1,32 @@
-Welcome to the Vex wiki!
+Wiki:
+    INFO
+    DECORATION
+    TWEAKES
+        Chicken Shedding
+        Clay Conversion (1.13)
+        Stone tools crafted with stone (1.13)
+
+    WORLD
+        Guardians in Oceans
+        Blazes Everywhere in nether
+        Potion Tipped Skeletons
+        Giant Slimes
+        Giant Magma Cubes
+
+    MISC
+        Horse Varient Leather
+        Cow/Mooshroom Leather
+        Llama variant Leather
+        Rabbit Variant Hide
+        rabbit Variant Feet
+        Shulker Colored Shells
+
+    HEADS - all mobs that drop a head when killed by a charged creeper
+        Pig
+        Sheep (all 16)
+        Cow/Mooshroom
+        Ghast
+        Blaze
+        (cave)Spider
+       
+         
