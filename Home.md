@@ -42,39 +42,53 @@
         Squid
 
     Mob Drops
-        Bat
-        Blaze
-        Cave Spider
-        Chicken
-        Cow
-        Creeper
-        Donkey
-        Elder Guardian
-        Ender Dragon
-        Enderman
-        Endermite
-        Evoker
-        Ghast
-        Giant
-        Guardian
-        Horse
-        Husk
-        Illusioner
-        Iron Golem
-        Llama
-        Magma Cube
-        Mooshroom
-        Mule
-        Ocelot
-        Parrot
-        Pig
-        Polar Bear
-        Rabbit
-        Sheep
-        Shulker
-        Silverfish
-        Skeleton
-        Skeleton Horse
-        Slime
-        Snow Golem
-        Spider
+###         Bat
+###         Blaze
+###         Cave Spider
+###         Chicken
+###         Cow
+###         Creeper
+###         Donkey
+###         Elder Guardian
+###         Ender Dragon
+###         Enderman
+###         Endermite
+###         Evoker
+###         Ghast
+###         Giant
+###         Guardian
+###         Horse
+###         Husk
+###         Illusioner
+###         Iron Golem
+###         Llama
+###         Magma Cube
+###         Mooshroom
+###         Mule
+###         Ocelot
+###         Parrot
+###         Pig
+###         Polar Bear
+###         Rabbit
+###         Sheep
+###         Shulker
+###         Silverfish
+###         Skeleton
+###         Skeleton Horse
+###         Slime
+###         Snow Golem
+###         Spider
+###         Squid
+###         Stray
+###         Vex
+###         Vindicator
+###         Villager
+###         Witch
+###         Wither
+###         Wither Skeleton
+###         Wither Skeleton
+###         Wolf
+###         Zombie
+###         Zombie Horse
+###         Zombie Pigman
+###         Zombie Villager
