@@ -1,4 +1,5 @@
-Wiki:
+LootBound Wiki:
+
     INFO
     DECORATION
         
