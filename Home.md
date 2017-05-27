@@ -42,4 +42,15 @@
         Squid
 
     Mob Drops
-        http://minecraft.gamepedia.com/Bat
+        Bat
+        Blaze
+        Cave Spider
+        Chicken
+        Cow
+        Creeper
+        Donkey
+        Elder Guardian
+        Ender Dragon
+        Enderman
+        Endermite
+        Evoker
