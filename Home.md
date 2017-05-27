@@ -76,4 +76,5 @@
         Skeleton
         Skeleton Horse
         Slime
-        
+        Snow Golem
+        Spider
