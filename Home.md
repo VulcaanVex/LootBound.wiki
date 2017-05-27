@@ -40,3 +40,6 @@
         Stray
         Husk
         Squid
+
+    Mob Drops
+        http://minecraft.gamepedia.com/Bat
