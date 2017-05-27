@@ -1,6 +1,7 @@
 Wiki:
     INFO
     DECORATION
+        
     TWEAKES
         Chicken Shedding
         Clay Conversion (1.13)
@@ -20,6 +21,7 @@ Wiki:
         Rabbit Variant Hide
         rabbit Variant Feet
         Shulker Colored Shells
+        1.11/Console/pocket Achievements (1.12)
 
     HEADS - all mobs that drop a head when killed by a charged creeper
         Pig
@@ -28,5 +30,12 @@ Wiki:
         Ghast
         Blaze
         (cave)Spider
-       
-         
+        Wither
+        (Elder)Guardian
+        Enderman
+        Slime
+        Magma Cube
+        Zombie Pigman
+        Stray
+        Husk
+        Squid
