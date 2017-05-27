@@ -54,3 +54,26 @@
         Enderman
         Endermite
         Evoker
+        Ghast
+        Giant
+        Guardian
+        Horse
+        Husk
+        Illusioner
+        Iron Golem
+        Llama
+        Magma Cube
+        Mooshroom
+        Mule
+        Ocelot
+        Parrot
+        Pig
+        Polar Bear
+        Rabbit
+        Sheep
+        Shulker
+        Silverfish
+        Skeleton
+        Skeleton Horse
+        Slime
+        
