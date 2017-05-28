@@ -24,7 +24,7 @@
         Shulker Colored Shells
         1.11/Console/pocket Achievements (1.12)
 
-##    HEADS - all mobs that drop a head when killed by a charged creeper
+##    **HEADS** - all mobs that drop a head when killed by a charged creeper
         Pig
         Sheep (all 16)
         Cow/Mooshroom
